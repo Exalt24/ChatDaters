@@ -36,14 +36,14 @@ gem "faker"
 gem "graphql"
 gem "rack-cors"
 gem "apollo_upload_server"
-gem "jwt", "~> 3.3"
+gem "jwt", "~> 3.4"
 gem "open-uri"
 gem "aws-sdk-s3", require: false
 gem "mini_magick"
 gem "mail"
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
-gem "image_processing", "~> 2.2"
+gem "image_processing", "~> 2.3"
 
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
